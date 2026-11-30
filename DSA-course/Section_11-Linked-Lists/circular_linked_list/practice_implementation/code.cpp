@@ -140,7 +140,7 @@ public:
 
             tempTail -> next = nullptr;
             
-            delete tempTail;
+            delete tempTail; 
         }
     }
 
