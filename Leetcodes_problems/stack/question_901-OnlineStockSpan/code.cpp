@@ -29,6 +29,7 @@ int main()
         else{
             ans[i] = i - s.top(); // i - prevHigh
         }
+        //pushing prevHigh in the stack.
         s.push(i);
     }
 
