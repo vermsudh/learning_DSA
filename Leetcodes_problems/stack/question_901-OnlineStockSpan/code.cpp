@@ -8,8 +8,7 @@ int main()
     //Stock Prices: 
     vector<int> price = {100, 80, 60, 70, 60, 75, 85};
 
-    //solution
-    
+    //solution                                              
 
     //1) Lets create a vector that is going to store our span values. 
     vector<int> ans(price.size(), 0);
