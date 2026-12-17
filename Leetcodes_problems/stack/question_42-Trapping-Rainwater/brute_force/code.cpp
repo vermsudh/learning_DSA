@@ -34,7 +34,7 @@ int trapRainWater(vector<int>& nums){
 
     int n = nums.size();
 
-    int leftMax = nums[0];
+    int leftMax = 0;
 
     for(int i = 0; i < n; i++){
         //The outer loop will help us to find the leftMax.
