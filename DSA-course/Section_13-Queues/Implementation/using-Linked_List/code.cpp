@@ -44,13 +44,18 @@ public:
         if(empty()){
             cout << "The LL is empty";
             return;
-        }else{ // O(1)
-            Node* temp = head;
+        }// O(1)
 
-            head = temp -> next;
+        Node* temp = head;
 
-            delete temp;
+        head = temp -> next;
+
+        if(head == nullptr){
+            tail = nullptr;
         }
+
+        delete temp;
+        
     }
 
     //3) Now, we would have 
@@ -69,12 +74,38 @@ public:
         return false;
     }
 
-
-
+    //5) Print function to print the queue. 
+    void print(){
+        if(head == nullptr){
+            cout << "The queue is empty." << endl;
+        }else{
+            Node* temp = head;
+            while(temp != nullptr){
+                cout << temp -> data << " ";
+                temp = temp -> next;
+            }
+            cout << endl;
+        }
+    }
 };
 
 
 int main()
 {
+
+    Queue q1;
+
+    q1.push(1);
+    q1.push(2);
+    q1.push(3);
+    q1.push(4);
+    q1.push(5);
+
+    q1.print();
+
+    q1.pop();
+
+    q1.print();
+
     return 0;
 }
