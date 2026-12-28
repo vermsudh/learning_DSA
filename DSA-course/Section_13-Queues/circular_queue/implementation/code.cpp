@@ -41,6 +41,14 @@ public:
             return;
         }
         //Pop means that we have to delete the element at front pos. 
+
+        // Pop 1 value (deQueue()):
+
+        // front = (0 + 1) % 3 = 1 (now points to 1)
+
+        // currentSize = 2 (index 0 is now free to reuse!)
+
+
         f = (f + 1) % capacity;
         currSize --;
     }
